@@ -10,10 +10,10 @@ allowBuilds:
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.23.0
-  - '@solidjs/signals@2.0.3'
-  - '@solidjs/web@2.0.3'
-  - solid-js@2.0.3
+  - pnpm@12.25.1
+  - '@solidjs/signals@2.0.4'
+  - '@solidjs/web@2.0.4'
+  - solid-js@2.0.4
   - solid-styled@1.0.0
   - cross-spawn@7.1.0
 
