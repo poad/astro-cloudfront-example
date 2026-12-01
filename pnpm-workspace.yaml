@@ -15,9 +15,11 @@ minimumReleaseAgeExclude:
   - '@solidjs/web@2.0.3'
   - solid-js@2.0.3
   - solid-styled@1.0.0
+  - cross-spawn@7.1.0
 
 overrides:
   chokidar: '>=5'
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
   semver: '>=7'
 
