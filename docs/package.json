@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@astrojs/solid-js": "^7.1.6",
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@astrojs/tailwind": "^6.0.2",
     "@solidjs/web": "^2.0.4",
     "@tailwindcss/vite": "^4.3.5",
