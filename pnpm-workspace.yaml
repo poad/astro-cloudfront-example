@@ -10,13 +10,13 @@ allowBuilds:
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.26.0
-  - '@solidjs/signals@2.0.4'
-  - '@solidjs/web@2.0.4'
-  - solid-js@2.0.4
+  - pnpm@12.28.0
+  - node@26.15.0
+  - '@solidjs/signals@2.0.5'
+  - '@solidjs/web@2.0.5'
+  - solid-js@2.0.5
   - solid-styled@1.0.0
   - cross-spawn@7.1.0
-  - node@26.14.0
 
 overrides:
   chokidar: '>=5'
