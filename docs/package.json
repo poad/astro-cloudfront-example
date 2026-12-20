@@ -13,11 +13,11 @@
     "@astrojs/solid-js": "^8.0.1",
     "@astrojs/starlight": "^0.43.3",
     "@astrojs/tailwind": "^6.0.2",
-    "@solidjs/web": "^2.0.5",
+    "@solidjs/web": "^2.0.6",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.1",
     "sharp": "^0.35.6",
-    "solid-js": "^2.0.5",
+    "solid-js": "^2.0.6",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
