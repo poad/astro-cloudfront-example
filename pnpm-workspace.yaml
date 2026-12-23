@@ -22,6 +22,7 @@ overrides:
   chokidar: '>=5'
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   css-what@>=2.0.0 <8.1.0: ^8.1.0
+  domutils@>=1.0.0 <=4.0.2: ^4.1.0
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
   semver: '>=7'
 
