@@ -2012,8 +2012,8 @@ packages:
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
 
-  brace-expansion@5.1.5:
-    resolution: {integrity: sha512-+yXzsV+RwvCAGqV8W0WILg2cuoFtwpbbgup8JMlffopXf4sr/IJIewUK3tzaoO7oapMGKT4OEBFOh6bvxIy3rA==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   browserslist@4.29.6:
@@ -2028,8 +2028,8 @@ packages:
     resolution: {integrity: sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==}
     engines: {node: '>=6'}
 
-  caniuse-lite@1.0.30001834:
-    resolution: {integrity: sha512-m7Jffh8Vc/0K0JdR3aX6Z7iwvq1uzJpGUCTdaiQwBCv2XY7RTB1+m4n102UYldosdAgKCDoilszszKnFxIetPA==}
+  caniuse-lite@1.0.30001835:
+    resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
 
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
@@ -2196,8 +2196,8 @@ packages:
     resolution: {integrity: sha512-2QF/g9/zTaPDc3BjNcVTGoBbXBgYfMTTceLaYcFJ/W9kggFUkhxD/hMEeuLKbugyef9SqAx8cpgwlIP/jinUTA==}
     engines: {node: '>=4'}
 
-  electron-to-chromium@1.5.510:
-    resolution: {integrity: sha512-v+4S/htY4lE6iVOmTR1aA+gi4K8GpZBwRD079gBMSqq1CdNzUcYSr4jzNjoAzRWpZCEMg+zUsPNHA8Xdts6e1A==}
+  electron-to-chromium@1.5.511:
+    resolution: {integrity: sha512-QNtMvwPwR+V6o22/rK59BeKI7BQSElZysdRb1jZUEYBMZ1B+5dGm2fVU2u0t0tyteFsu9oVTI41/M37GQpAWcA==}
 
   enhanced-resolve@5.27.3:
     resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
@@ -2684,8 +2684,8 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.5.0:
-    resolution: {integrity: sha512-BwC5l3uC6a3G0/UsDKnicfm5ZMaXbvHxwxqMuAlJ4mhdEMgkYA/+1MhKTXEbhFYfbXfiaBUHHnf0Ye0r7mTXaw==}
+  magic-string@1.5.1:
+    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
 
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
@@ -3153,8 +3153,8 @@ packages:
     resolution: {integrity: sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==}
     engines: {node: '>=11.0.0'}
 
-  sax@1.6.2:
-    resolution: {integrity: sha512-LsruXmwJLcJOFrllGfJTKFz77aqsretbvwhNhEW3Pk9t4M5WNiwT8wdxoHBnupsMVIw8LSGd/ZoXsWHo12YTew==}
+  sax@1.8.1:
+    resolution: {integrity: sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==}
     engines: {node: '>=11.0.0'}
 
   semver@7.8.6:
@@ -3735,7 +3735,7 @@ snapshots:
       hastscript: 9.0.3
       i18next: 27.2.13(typescript@7.0.2)
       klona: 2.0.6
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       mdast-util-directive: 3.2.1
       mdast-util-to-markdown: 2.2.6
       mdast-util-to-string: 4.0.0
@@ -3774,7 +3774,7 @@ snapshots:
       '@astrojs/runtime': 0.1.4
       common-ancestor-path: 2.0.0
       devalue: 6.0.4
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       rolldown: 1.4.0
       smol-toml: 1.9.1
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
@@ -4509,7 +4509,7 @@ snapshots:
       enhanced-resolve: 5.27.3
       jiti: 2.7.0
       lightningcss: 1.33.0
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       source-map-js: 1.3.0
       tailwindcss: 4.3.5
 
@@ -4878,7 +4878,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.0
+      magic-string: 1.5.1
     optionalDependencies:
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
 
@@ -4945,7 +4945,7 @@ snapshots:
       html-escaper: 3.0.3
       http-cache-semantics: 4.3.0
       jsonc-parser: 3.3.1
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       magicast: 0.5.5
       mri: 1.2.0
       mrmime: 2.0.1
@@ -5011,7 +5011,7 @@ snapshots:
   autoprefixer@10.7.1(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
-      caniuse-lite: 1.0.30001834
+      caniuse-lite: 1.0.30001835
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.35
@@ -5051,15 +5051,15 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@5.1.5:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.44
-      caniuse-lite: 1.0.30001834
-      electron-to-chromium: 1.5.510
+      caniuse-lite: 1.0.30001835
+      electron-to-chromium: 1.5.511
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -5073,7 +5073,7 @@ snapshots:
 
   callsites@3.1.0: {}
 
-  caniuse-lite@1.0.30001834: {}
+  caniuse-lite@1.0.30001835: {}
 
   ccount@2.0.1: {}
 
@@ -5205,7 +5205,7 @@ snapshots:
 
   dset@3.1.4: {}
 
-  electron-to-chromium@1.5.510: {}
+  electron-to-chromium@1.5.511: {}
 
   enhanced-resolve@5.27.3:
     dependencies:
@@ -5724,7 +5724,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.0:
+  magic-string@1.5.1:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -5960,7 +5960,7 @@ snapshots:
   minimatch@11.0.13:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.5
+      brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
@@ -6235,7 +6235,7 @@ snapshots:
 
   sax@1.6.1: {}
 
-  sax@1.6.2: {}
+  sax@1.8.1: {}
 
   semver@7.8.6: {}
 
@@ -6301,7 +6301,7 @@ snapshots:
     dependencies:
       '@types/node': 26.6.12
       '@types/sax': 1.2.7
-      sax: 1.6.2
+      sax: 1.8.1
 
   smol-toml@1.9.1: {}
 
@@ -6553,7 +6553,7 @@ snapshots:
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
